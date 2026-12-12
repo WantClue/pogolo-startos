@@ -22,7 +22,7 @@ Open the **Web UI**. The **Connect your miners** card at the top lists everythin
 
 If your server has more than one address, pick the one your miners can reach from the list. Use a LAN address — miners cannot connect over Tor. If the card has no address, enable a LAN address under **Interfaces → Stratum Server** in StartOS.
 
-Use your Bitcoin address followed by a worker name as the username, for example `bc1q….worker1`. Every block found pays the address before the dot. Always include the `.worker1` part: pogolo 1.1.7 treats a bare address as an invalid username. With no default payout address, the channel or login is refused. With a default payout address, a bare address or any other invalid username mines to that default instead — not to the address in the username.
+Use your Bitcoin address followed by a worker name as the username, for example `bc1q….worker1`. Every block found pays the address before the dot. A bare address with no worker name also works. If you set a default payout address, a username that is not a valid address mines to that default instead, with the whole username as its worker name.
 
 ## Watching the pool
 
